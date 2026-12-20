@@ -17,6 +17,7 @@ dist-ssr
 !.vscode/extensions.json
 .idea
 .DS_Store
+Thumbs.db
 *.suo
 *.ntvs*
 *.njsproj
@@ -25,3 +26,15 @@ dist-ssr
 
 # Vite cache
 .vite
+
+# Выгрузки закрытых материалов (Telegram-экспорт клуба) — никогда не коммитить
+_source/
+
+# Локальные настройки Claude Code (конфиг запуска с путями этой машины)
+.claude/
+
+# Переменные окружения и привязка Vercel CLI
+.env
+.env.*
+!.env.example
+.vercel

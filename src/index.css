@@ -4,3 +4,21 @@ html, body {
   min-height: 100%;
   margin: 0;
 }
+
+/* Закреплённая навигация сверху не перекрывает блок при переходе по якорю */
+section,
+[id] {
+  scroll-margin-top: 88px;
+}
+
+/* Без анимаций, если в системе включено «Уменьшить движение» */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
